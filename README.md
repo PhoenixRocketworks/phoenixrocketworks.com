@@ -1,6 +1,6 @@
-# pythonphoenix.com
+# phoenixrocketworks.com
 
-This repository is the public marketing website for [pythonphoenix.com](https://pythonphoenix.com). It describes **Phoenix Sort**, a Windows desktop app from Phoenix Rocketworks that watches folders and sorts files into category folders.
+This repository is the public marketing website for [phoenixrocketworks.com](https://phoenixrocketworks.com). It describes **Phoenix Sort**, a Windows desktop app from Phoenix Rocketworks that watches folders and sorts files into category folders.
 
 The site is plain HTML and CSS. There is no build step, no npm install, and no paid hosting. After the owner merges to `main`, GitHub Pages can publish the files for free.
 
@@ -15,7 +15,7 @@ The site is plain HTML and CSS. There is no build step, no npm install, and no p
 | `terms.html` | Terms of service template |
 | `refunds.html` | Refund policy template |
 | `404.html` | Not-found page |
-| `CNAME` | Custom domain: `pythonphoenix.com` |
+| `CNAME` | Custom domain: `phoenixrocketworks.com` |
 | `.nojekyll` | Tells GitHub Pages not to run Jekyll |
 | `robots.txt` | Allows crawlers and points to the sitemap |
 | `sitemap.xml` | Lists the public pages |
@@ -71,7 +71,7 @@ python -m http.server
 
 Then visit `http://localhost:8000/`.
 
-Internal links use relative paths so the same files work at `https://pythonphoenix-1.github.io/pythonphoenix.com/` and later at `https://pythonphoenix.com/`. The `404.html` page uses root-relative links such as `/index.html`, which work on the custom domain.
+Internal links use relative paths so the same files work at `https://phoenixrocketworks.github.io/phoenixrocketworks.com/` and later at `https://phoenixrocketworks.com/`. The `404.html` page uses root-relative links such as `/index.html`, which work on the custom domain.
 
 ## Enable GitHub Pages
 
@@ -80,12 +80,12 @@ Internal links use relative paths so the same files work at `https://pythonphoen
 3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
 4. Set **Branch** to **main** and the folder to **/ (root)**.
 5. Click **Save**.
-6. Under **Custom domain**, enter `pythonphoenix.com` and click **Save**. The `CNAME` file already in this repository sets the same domain.
+6. Under **Custom domain**, enter `phoenixrocketworks.com` and click **Save**. The `CNAME` file already in this repository sets the same domain.
 7. After DNS is set and the certificate is issued, tick **Enforce HTTPS**. That checkbox can take up to 24 hours to become available.
 
 ## Polar checkout overlay
 
-The Buy button on `pricing.html` can open Polar’s checkout overlay. In the Polar dashboard, add `pythonphoenix.com` (and `www.pythonphoenix.com`) to the allowed embed hosts. If those hosts are missing, the overlay will not open and the button still works as a normal link to Polar’s hosted checkout.
+The Buy button on `pricing.html` can open Polar’s checkout overlay. In the Polar dashboard, add `phoenixrocketworks.com` (and `www.phoenixrocketworks.com`) to the allowed embed hosts. If those hosts are missing, the overlay will not open and the button still works as a normal link to Polar’s hosted checkout.
 
 ## Legal pages
 
